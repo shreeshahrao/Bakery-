@@ -8,7 +8,7 @@ description: Build a distinctive, fully responsive bakery / cake shop / patisser
 Warm and hand-made, never a generic template. Start from `assets/starter.html` (header, footer, decorations, responsive CSS, JS). Pick ONE preset from `references/presets.md`; never mix palettes.
 
 ## 1. Brief
-Ask only for bakery name + city. Defaults: `classic` preset; single `index.html` (React if the project already uses it); WhatsApp ordering; 6 products with local prices.
+Ask only for bakery name + city. Defaults: `classic` preset; single `index.html` (React if the project already uses it); WhatsApp ordering; 6 products with local prices. Fill gaps from `data/bakery.json` (sample menu, hours, FAQ).
 
 ## 2. Handwriting
 - Script font only for: logo, one hero word, section kickers, price tags, signatures, footer sign-off. Never body, buttons, nav, <18px or >6 words.

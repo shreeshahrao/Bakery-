@@ -1,0 +1,85 @@
+{
+  "_note": "SAMPLE DATA. Replace the name, address, phone, licence, photos and reviews with the real bakery's details before publishing.",
+  "bakery": {
+    "name": "Butter & Bloom",
+    "tagline": "Small-batch cakes, breads and cookies, baked to order",
+    "established": 2021,
+    "preset": "classic",
+    "city": "Mangaluru",
+    "address": {
+      "street": "12 Bendoor Main Rd",
+      "locality": "Bendoor",
+      "city": "Mangaluru",
+      "state": "Karnataka",
+      "postalCode": "575002",
+      "country": "IN",
+      "mapUrl": "https://maps.google.com/?q=Bendoor+Mangaluru"
+    },
+    "contact": {
+      "whatsapp": "91XXXXXXXXXX",
+      "phone": "+91 XXXXX XXXXX",
+      "email": "hello@example.com",
+      "instagram": "https://instagram.com/example"
+    },
+    "fssaiLicence": "XXXXXXXXXXXXXX",
+    "currency": "INR"
+  },
+  "announcement": "Order by 6 PM for next-day delivery · Free delivery above ₹999",
+  "hours": [
+    { "day": "Mon", "open": null, "close": null },
+    { "day": "Tue", "open": "09:00", "close": "20:00" },
+    { "day": "Wed", "open": "09:00", "close": "20:00" },
+    { "day": "Thu", "open": "09:00", "close": "20:00" },
+    { "day": "Fri", "open": "09:00", "close": "21:00" },
+    { "day": "Sat", "open": "08:00", "close": "21:00" },
+    { "day": "Sun", "open": "08:00", "close": "14:00" }
+  ],
+  "delivery": {
+    "orderCutoff": "18:00",
+    "freeDeliveryAbove": 999,
+    "deliveryFee": 60,
+    "areas": ["Bendoor", "Kadri", "Hampankatta", "Kankanady", "Bejai", "Falnir"]
+  },
+  "categories": ["Cakes", "Cupcakes", "Breads", "Cookies", "Brownies", "Seasonal"],
+  "products": [
+    { "id": "red-velvet", "name": "Red Velvet Cake", "category": "Cakes", "price": 750, "unit": "500 g", "eggless": true, "bestseller": true, "description": "Cocoa sponge with tangy cream-cheese frosting.", "image": "https://images.unsplash.com/photo-1586788680434-30d324b2d46f?w=800&q=80" },
+    { "id": "choco-truffle", "name": "Chocolate Truffle Cake", "category": "Cakes", "price": 800, "unit": "500 g", "eggless": true, "bestseller": true, "description": "Dark chocolate ganache layered three ways.", "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800&q=80" },
+    { "id": "banana-bread", "name": "Banana Walnut Bread", "category": "Breads", "price": 380, "unit": "loaf", "eggless": false, "bestseller": true, "description": "Ripe bananas, toasted walnuts, brown butter.", "image": "https://images.unsplash.com/photo-1606101273945-e9eba91c0dc4?w=800&q=80" },
+    { "id": "sourdough", "name": "Classic Sourdough", "category": "Breads", "price": 320, "unit": "loaf", "eggless": true, "bestseller": false, "description": "48-hour ferment, crackly crust, open crumb.", "image": "https://images.unsplash.com/photo-1585478259715-876acc5be8eb?w=800&q=80" },
+    { "id": "choco-chip", "name": "Choco Chip Cookies", "category": "Cookies", "price": 290, "unit": "box of 6", "eggless": false, "bestseller": true, "description": "Crisp edges, gooey middle, sea-salt finish.", "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=800&q=80" },
+    { "id": "fudge-brownie", "name": "Fudge Brownies", "category": "Brownies", "price": 360, "unit": "box of 4", "eggless": true, "bestseller": true, "description": "Dense, fudgy and properly chocolatey.", "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=800&q=80" },
+    { "id": "vanilla-cupcakes", "name": "Vanilla Bean Cupcakes", "category": "Cupcakes", "price": 420, "unit": "box of 6", "eggless": true, "bestseller": false, "description": "Madagascar vanilla with whipped buttercream.", "image": "https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?w=800&q=80" },
+    { "id": "plum-cake", "name": "Mangalorean Plum Cake", "category": "Seasonal", "price": 650, "unit": "500 g", "eggless": false, "bestseller": true, "description": "Rum-soaked fruit, warm spices. December only.", "image": "https://images.unsplash.com/photo-1607920591413-4ec007e70023?w=800&q=80" }
+  ],
+  "customCakes": {
+    "leadTimeDays": 2,
+    "startingPrice": 1200,
+    "steps": [
+      { "title": "Choose your flavour", "text": "Pick a sponge and filling, or ask us for a favourite." },
+      { "title": "Pick your design", "text": "Share a theme, colours or a reference photo." },
+      { "title": "Pickup or delivery", "text": "Collect from our kitchen or get it delivered across the city." }
+    ],
+    "flavours": ["Chocolate Truffle", "Red Velvet", "Vanilla Berry", "Butterscotch", "Pineapple", "Tender Coconut"],
+    "occasions": ["Birthday", "Anniversary", "Wedding", "Baby Shower", "Corporate"]
+  },
+  "story": {
+    "heading": "From our home kitchen to yours",
+    "text": "What started as birthday cakes for friends became a small bakery run from our home kitchen. We still bake every order fresh, in small batches, with real butter and no shortcuts.",
+    "signature": "— the Butter & Bloom team"
+  },
+  "reviews": [
+    { "_placeholder": true, "name": "Sample Customer A", "rating": 5, "text": "The red velvet was the star of the party. Moist and not too sweet." },
+    { "_placeholder": true, "name": "Sample Customer B", "rating": 5, "text": "Ordered a custom birthday cake on WhatsApp and it looked exactly like the reference." },
+    { "_placeholder": true, "name": "Sample Customer C", "rating": 4, "text": "Best banana bread in town. We order a loaf every weekend." }
+  ],
+  "faq": [
+    { "q": "Do you make eggless cakes?", "a": "Yes. Most cakes, brownies and cupcakes are available eggless at no extra cost." },
+    { "q": "How early should I order a custom cake?", "a": "At least 2 days ahead, and a week ahead for tiered or wedding cakes." },
+    { "q": "How do I pay?", "a": "UPI or cash on delivery. We confirm every order on WhatsApp." }
+  ],
+  "seo": {
+    "title": "Butter & Bloom | Home Bakery in Mangaluru",
+    "description": "Handmade cakes, breads, cookies and custom celebration cakes from a home bakery in Mangaluru. Order on WhatsApp.",
+    "ogImage": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=1200&q=80"
+  }
+}
